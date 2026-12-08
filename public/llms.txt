@@ -1,0 +1,24 @@
+# CreativeLabsGTO
+
+> Boutique creative technology and 3D modeling studio operating between Mexico and Paris (Est. 2024).
+
+CreativeLabsGTO designs and engineers 3D digital twins, real-time WebGL and TouchDesigner experiences, luxury CGI campaigns, physical light installations, and open-source local 3D AI tooling.
+
+## Flagship Free Open-Source Tool
+- [CreativeLabs Studio — Free Local Image-to-3D AI Modeling](https://creativelabsgto.com/creativelabs-studio/): Open-source Windows desktop app turning product photos and text prompts into textured, quad-retopologized game-ready GLB and FBX 3D assets locally on an 8 GB NVIDIA GPU using Hunyuan3D-2.1 and Blender retopology. $0 cost, no cloud uploads, no credits.
+- [GitHub Repository](https://github.com/NicoFromCreativeLabs/CreativelabsStudio)
+- [AI Asset Finisher Blender Add-on](https://github.com/NicoFromCreativeLabs/ai-asset-finisher)
+
+## Core Capabilities
+- 3D Modeling, Quad Retopology & PBR Baking
+- Local 3D AI Pipelines & Custom Blender / TouchDesigner Tooling
+- Creative Technology, WebGL, Three.js & Interactive Installations
+- Product CGI, Luxury Jewelry Digital Twins & UI/UX Engineering
+
+## Links & Contact
+- Website: https://creativelabsgto.com/
+- Portfolio Showcase: https://spitaliernicolas.myportfolio.com/
+- GitHub: https://github.com/NicoFromCreativeLabs
+- Instagram: https://www.instagram.com/creativelabsgto/
+- LinkedIn: https://www.linkedin.com/company/creativelabsgto/
+- Email: hello@creativelabsgto.com
